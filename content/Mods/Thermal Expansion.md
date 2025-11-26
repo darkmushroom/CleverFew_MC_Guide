@@ -11,9 +11,15 @@ Dynamos lose power over time and operate less efficiently when "backed up" (full
 
 (Use an `Arboreal Extractor` on rubberwood trees to extract uncured rubber. This rubber can be cooked in a furnace to produce the rubber you need to construct the `Redstone Flux Cell`.)
 
-Once you have a way to generate and optionally store power, you can proceed to construct any variety of processing machines in this modpack. A good place to start would be a `Pulverizer` (to double ores) and an `Electric Furnace` (to cook stuff with electricity). 
+Once you have a way to generate and optionally store power, you can proceed to construct any variety of processing machines in this modpack. A good place to start would be a `Pulverizer` (to double ores) and an `Redstone Furnace` (to cook stuff with electricity). 
 
 *This mod also plays nice with Redstone Arsenal, which provides a fairly inexpensive set of electric tools and armor.*
 
+## Sample setup
+![[Thermal Expansion sample setup.png]]
+
+Here we have a `Stirling Dynamo` (bottom left) powering a `Redstone Flux Cell` (bottom middle). This Flux Cell feeds power to a `Pulverizer` (top) and a `Redstone Furnace` (bottom right).
+
+*To extend the range and capacity of your factory, you can use Fluxducts to transfer power from your Flux Cell to your machines.*
 ## How to learn more
 The in-game guide (`Thermalpedia`) is likely your best source of information. It can be crafted with a book and a crescent hammer.

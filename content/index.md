@@ -1,21 +1,16 @@
 ---
 title: Builder's Paradise Guide
 ---
-
 *For people who haven't played Minecraft in years*
 
 Builder's Paradise is a casual industrial pack aimed with a focus on easy progression and aesthetics. Like Minecraft itself, there are no specific set goals or quests to guide you forward, so the game is driven by your own imagination and creativity.
 
-The goal of this guide is to introduce you to some of the more comprehensive mods, give you a working understanding of their core mechanics, and turn ideas, desires, and unhealthy impulses into action.
-
-## How these pages are laid out:
-Every subheading will include
-1. Mod name
-2. Description
-3. Main source of power
-4. Basic introduction/getting started
-5. How to learn more
-
+This guide is aimed towards players who have played vanilla Minecraft before. Within we will:
+1. Cover the basics of [getting the modpack installed](Installation)
+2. Provide some general advice for the [new UI elements common in modded Minecraft](WTF%20am%20I%20looking%20at?)
+3. [Discover how to craft any item in the game](REI)
+4. Introduce you to some of the more comprehensive mods in this pack
+5. Give you a working understanding of their core mechanics and turn ideas, desires, and gross impulses into action
 ## Speaking of impulses:
 
 * [I always wanted to run a town (Minecolonies)](Minecolonies)
