@@ -7,6 +7,7 @@ When you open your inventory (default: E) you will be presented with your curren
 Here is an example of what happens when you type, 'apple' into the search field
 ![[inventory - REI.png]]
 The primary search is a fuzzy search by block or item name.
+
 Prepend `@` to your search to search for blocks within a specific mod.
 > Example: @bakery apple will search for the word apple in any mod with the name bakery. In our modpack this will find all apple items from the \[Let's Do\] Bakery mod.
 
