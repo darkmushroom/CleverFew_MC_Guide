@@ -1,4 +1,4 @@
-Roughly Enough Items (REI/JEI) is an incredibly powerful mod that allows you to search through *every block in the modpack*, learn almost any recipe, and query how different machines and mods interact with each item.
+Roughly Enough Items (REI/JEI) is an incredibly powerful mod that allows you to search through *every block in the modpack*, learn almost any recipe, and query how different machines and mods interact with eachother.
 
 ## Basic usage
 When you open your inventory (default: E) you will be presented with your current armor, avatar, and held items as normal. To the right however, you will see a list of every block and item in the game. In the bottom middle of the screen you will find a search bar which you can use to filter the list to the right.

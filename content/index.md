@@ -9,7 +9,7 @@ This guide is aimed towards players who have played vanilla Minecraft before. Wi
 1. Cover the basics of [getting the modpack installed](Installation)
 2. Provide some general advice for the [new UI elements common in modded Minecraft](WTF%20am%20I%20looking%20at?)
 3. [Discover how to craft any item in the game](REI)
-4. Introduce you to some of the more comprehensive mods in this pack
+4. Introduce you to some of the more comprehensive mods in this pack (below)
 5. Give you a working understanding of their core mechanics and turn ideas, desires, and gross impulses into action
 ## Speaking of impulses:
 
@@ -18,8 +18,8 @@ This guide is aimed towards players who have played vanilla Minecraft before. Wi
 
 ### Processing:
 * [I want to build a little factory (Thermal Expansion)](Thermal%20Expansion)
-* I want to build a big factory (Immersive Engineering)
-* I want to build a factory so goddamn big Willy Wonka would be jealous (Create)
+* [I want to build a big factory (Immersive Engineering)](Immersive%20Engineering)
+* [I want to build a factory so goddamn big Willy Wonka would be jealous (Create)](Create)
 * I want to build a fairy flower factory (Botania (it's cool I promise))
 
 ### Magic:

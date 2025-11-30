@@ -1,9 +1,13 @@
 Minecolonies is a village sim mod where you take on the role of mayor - recruiting members for and fostering a village with villagers to do your bidding. 
 
+## What can I do with this mod?
+* Build an awesome looking village
+* Found a colony of dedicated workers who can harvest resources, farm, craft, and fight for you
+* Solve (occasionally complex) city planning and the logistical challenges that coincide
+
 ## Main source of power
 The labor of your villagers who require food, housing, safety, and work to sustain themselves.
-
-## Basic introduction
+## Basic how-to
 You may either recuperate an abandoned colony you find out in the world, or start one of your own by crafting a Supply Ship or Supply Camp. 
 
 ### If recuperating a village

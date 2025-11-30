@@ -1,9 +1,14 @@
 Thermal Expansion is a comprehensive tech mod and a straightforward solution for processing the various ores and minerals you'll inevitably dig up in the world. (Processing here means getting more out of the materials than simply smelting them down in a furnace.)
 
+## What can I do with this mod?
+* Generate power that can be used with this and other mods
+* Process resources, often improving their yield or usefulness
+* Craft resources more easily than it would be to harvest them (e.g. Obsidian, Ice, Snow)
+* Craft a badass set of power armor and tools
 ## Main source of power
 Thermal expansion machines accept (and generators in this mod produce) a type of power known as Redstone Flux (or RF). 
 
-## Basic Introduction
+## Basic how-to
 Your initial power source for this mod will likely be the `Stirling Dynamo`, which runs on dry combustible fuel (much like the vanilla furnace).
 
 
